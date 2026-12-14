@@ -1,0 +1,81 @@
+{
+    "stock_availables": [
+        {
+            "id": 509,
+            "id_product": "153",
+            "id_product_attribute": "0",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        {
+            "id": 510,
+            "id_product": "153",
+            "id_product_attribute": "0",
+            "id_shop": "2",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        {
+            "id": 511,
+            "id_product": "153",
+            "id_product_attribute": "0",
+            "id_shop": "3",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        {
+            "id": 513,
+            "id_product": "153",
+            "id_product_attribute": "440",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        {
+            "id": 514,
+            "id_product": "153",
+            "id_product_attribute": "441",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        {
+            "id": 515,
+            "id_product": "153",
+            "id_product_attribute": "442",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        },
+        {
+            "id": 516,
+            "id_product": "153",
+            "id_product_attribute": "439",
+            "id_shop": "1",
+            "id_shop_group": "0",
+            "quantity": "0",
+            "depends_on_stock": "0",
+            "out_of_stock": "2",
+            "location": ""
+        }
+    ]
+}

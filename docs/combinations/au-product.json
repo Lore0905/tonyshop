@@ -1,0 +1,161 @@
+{
+    "products": [
+        {
+            "id": 153,
+            "id_manufacturer": "0",
+            "id_supplier": "1",
+            "id_category_default": "80",
+            "new": null,
+            "cache_default_attribute": "439",
+            "id_default_image": "169",
+            "id_default_combination": 439,
+            "id_tax_rules_group": "1",
+            "position_in_category": "7",
+            "manufacturer_name": false,
+            "quantity": "0",
+            "type": "simple",
+            "id_shop_default": "1",
+            "reference": "M0153",
+            "supplier_reference": "",
+            "location": "",
+            "width": "0.000000",
+            "height": "0.000000",
+            "depth": "0.000000",
+            "weight": "3.000000",
+            "quantity_discount": "0",
+            "ean13": "7426869234654",
+            "isbn": "",
+            "upc": "",
+            "mpn": "",
+            "cache_is_pack": "0",
+            "cache_has_attachments": "0",
+            "is_virtual": "0",
+            "state": "1",
+            "additional_delivery_times": "1",
+            "delivery_in_stock": "",
+            "delivery_out_stock": "",
+            "product_type": "combinations",
+            "on_sale": "0",
+            "online_only": "0",
+            "ecotax": "0.000000",
+            "minimal_quantity": "1",
+            "low_stock_threshold": null,
+            "low_stock_alert": "0",
+            "price": "24.581967",
+            "wholesale_price": "0.000000",
+            "unity": "",
+            "unit_price": "0.000000",
+            "unit_price_ratio": "0.000000",
+            "additional_shipping_cost": "0.000000",
+            "customizable": "0",
+            "text_fields": "0",
+            "uploadable_files": "0",
+            "active": "1",
+            "redirect_type": "404",
+            "id_type_redirected": "0",
+            "available_for_order": "1",
+            "available_date": "0000-00-00",
+            "show_condition": "0",
+            "condition": "new",
+            "show_price": "1",
+            "indexed": "1",
+            "visibility": "both",
+            "advanced_stock_management": "0",
+            "date_add": "2016-02-23 16:40:17",
+            "date_upd": "2023-10-06 12:29:35",
+            "pack_stock_type": "3",
+            "meta_description": "CARENE MINICROSS 8\" - plastiche minimoto parafango codone portanumero",
+            "meta_keywords": "",
+            "meta_title": "CARENE MINICROSS 8\" - plastiche minimoto parafango codone portanumero",
+            "link_rewrite": "dettagli-su-carene-minicross-8-plastiche-minimoto-parafango-codone-portanumero",
+            "name": "CARENE MINICROSS 8\" - plastiche minimoto parafango codone portanumero",
+            "description": "",
+            "description_short": "<p>DISPONIBILI VARI COLORI , CHIEDETECI PRIMA DELL'ACQUISTO O SPEDIREMO IN BASE A DISPONIBILITà</p>",
+            "available_now": "",
+            "available_later": "",
+            "associations": {
+                "categories": [
+                    {
+                        "id": "16"
+                    },
+                    {
+                        "id": "37"
+                    },
+                    {
+                        "id": "80"
+                    },
+                    {
+                        "id": "89"
+                    },
+                    {
+                        "id": "119"
+                    }
+                ],
+                "images": [
+                    {
+                        "id": "169"
+                    },
+                    {
+                        "id": "4187"
+                    },
+                    {
+                        "id": "4188"
+                    },
+                    {
+                        "id": "4189"
+                    }
+                ],
+                "combinations": [
+                    {
+                        "id": "439"
+                    },
+                    {
+                        "id": "440"
+                    },
+                    {
+                        "id": "441"
+                    },
+                    {
+                        "id": "442"
+                    }
+                ],
+                "product_option_values": [
+                    {
+                        "id": "35"
+                    },
+                    {
+                        "id": "37"
+                    },
+                    {
+                        "id": "38"
+                    },
+                    {
+                        "id": "36"
+                    }
+                ],
+                "stock_availables": [
+                    {
+                        "id": "509",
+                        "id_product_attribute": "0"
+                    },
+                    {
+                        "id": "516",
+                        "id_product_attribute": "439"
+                    },
+                    {
+                        "id": "513",
+                        "id_product_attribute": "440"
+                    },
+                    {
+                        "id": "514",
+                        "id_product_attribute": "441"
+                    },
+                    {
+                        "id": "515",
+                        "id_product_attribute": "442"
+                    }
+                ]
+            }
+        }
+    ]
+}

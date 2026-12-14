@@ -22,8 +22,10 @@
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
     "axios": "^1.18.1",
+    "cheerio": "^1.2.0",
     "dotenv": "^17.4.2",
     "fs": "^0.0.1-security",
+    "playwright": "^1.66.0",
     "xlsx": "^0.18.5"
   }
 }

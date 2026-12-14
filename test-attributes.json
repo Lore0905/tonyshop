@@ -1,0 +1,24 @@
+[
+  {
+    "groupId": "2",
+    "group": "Colore",
+    "options": [
+      {
+        "id": "35",
+        "value": "Rosso"
+      },
+      {
+        "id": "36",
+        "value": "Verde"
+      },
+      {
+        "id": "37",
+        "value": "Blu"
+      },
+      {
+        "id": "38",
+        "value": "Arancione"
+      }
+    ]
+  }
+]

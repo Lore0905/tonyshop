@@ -1,0 +1,484 @@
+{
+  "5": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Grigio",
+    "sourceProductId": "2713"
+  },
+  "8": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Bianco",
+    "sourceProductId": "2713"
+  },
+  "10": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Rosso",
+    "sourceProductId": "887"
+  },
+  "11": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Nero",
+    "sourceProductId": "2639"
+  },
+  "13": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Arancione",
+    "sourceProductId": "2336"
+  },
+  "14": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Blu",
+    "sourceProductId": "311"
+  },
+  "15": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Verde",
+    "sourceProductId": "4137"
+  },
+  "16": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Giallo fluo",
+    "sourceProductId": "2639"
+  },
+  "26": {
+    "groupId": "5",
+    "group": "Colore",
+    "value": "Caldo 3000-3200k",
+    "sourceProductId": "309"
+  },
+  "27": {
+    "groupId": "6",
+    "group": "Input",
+    "value": "12V",
+    "sourceProductId": "309"
+  },
+  "28": {
+    "groupId": "5",
+    "group": "Colore",
+    "value": "Neutro 4000-4500k",
+    "sourceProductId": "309"
+  },
+  "29": {
+    "groupId": "5",
+    "group": "Colore",
+    "value": "Freddo 5500-6000k",
+    "sourceProductId": "309"
+  },
+  "30": {
+    "groupId": "6",
+    "group": "Input",
+    "value": "24V",
+    "sourceProductId": "309"
+  },
+  "31": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Anteriore",
+    "sourceProductId": "2882"
+  },
+  "34": {
+    "groupId": "5",
+    "group": "Colore",
+    "value": "RGB standard",
+    "sourceProductId": "602"
+  },
+  "35": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Rosso"
+  },
+  "36": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Verde"
+  },
+  "37": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Blu"
+  },
+  "38": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Arancione"
+  },
+  "39": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Nero",
+    "sourceProductId": "2713"
+  },
+  "42": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Bianco lucido",
+    "sourceProductId": "3392"
+  },
+  "43": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Grigio",
+    "sourceProductId": "887"
+  },
+  "44": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Giallo",
+    "sourceProductId": "311"
+  },
+  "45": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Gomme off road",
+    "sourceProductId": "2283"
+  },
+  "46": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Modello A",
+    "sourceProductId": "92"
+  },
+  "47": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Modello B",
+    "sourceProductId": "92"
+  },
+  "48": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Camaleonte",
+    "sourceProductId": "3392"
+  },
+  "49": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "6 denti",
+    "sourceProductId": "271"
+  },
+  "50": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Nero lucido",
+    "sourceProductId": "3392"
+  },
+  "51": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "XS",
+    "sourceProductId": "2861"
+  },
+  "52": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "S",
+    "sourceProductId": "2861"
+  },
+  "53": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "M",
+    "sourceProductId": "2861"
+  },
+  "55": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "XL",
+    "sourceProductId": "2861"
+  },
+  "57": {
+    "groupId": "5",
+    "group": "Colore",
+    "value": "Bianco",
+    "sourceProductId": "2137"
+  },
+  "58": {
+    "groupId": "5",
+    "group": "Colore",
+    "value": "Nero",
+    "sourceProductId": "2137"
+  },
+  "59": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Ruota 16",
+    "sourceProductId": "1774"
+  },
+  "60": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Ruota 18",
+    "sourceProductId": "1774"
+  },
+  "63": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Camaleonte nero",
+    "sourceProductId": "3392"
+  },
+  "64": {
+    "groupId": "9",
+    "group": "Tipo batteria",
+    "value": "20Ah piombo",
+    "sourceProductId": "3448"
+  },
+  "65": {
+    "groupId": "9",
+    "group": "Tipo batteria",
+    "value": "20Ah litio",
+    "sourceProductId": "3448"
+  },
+  "66": {
+    "groupId": "9",
+    "group": "Tipo batteria",
+    "value": "30Ah litio",
+    "sourceProductId": "3448"
+  },
+  "67": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Senza lampadina e cablaggio",
+    "sourceProductId": "3608"
+  },
+  "68": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Con lampadina e cablaggio",
+    "sourceProductId": "3608"
+  },
+  "69": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "ROSA",
+    "sourceProductId": "2255"
+  },
+  "70": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Destra",
+    "sourceProductId": "544"
+  },
+  "71": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Sinistra",
+    "sourceProductId": "544"
+  },
+  "72": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Grigio lucido",
+    "sourceProductId": "3392"
+  },
+  "73": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "L",
+    "sourceProductId": "2861"
+  },
+  "74": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Solo avviamento a pedale",
+    "sourceProductId": "3987"
+  },
+  "75": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Avviamento a pedale + elettrico",
+    "sourceProductId": "3987"
+  },
+  "80": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "Ruote 12/10",
+    "sourceProductId": "3987"
+  },
+  "81": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "Ruote 14/12",
+    "sourceProductId": "3987"
+  },
+  "83": {
+    "groupId": "10",
+    "group": "Modello",
+    "value": "Versione acciaio",
+    "sourceProductId": "3987"
+  },
+  "84": {
+    "groupId": "10",
+    "group": "Modello",
+    "value": "Modello KAYO",
+    "sourceProductId": "474"
+  },
+  "85": {
+    "groupId": "10",
+    "group": "Modello",
+    "value": "Modello economico",
+    "sourceProductId": "474"
+  },
+  "86": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Modello C",
+    "sourceProductId": "92"
+  },
+  "89": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "28",
+    "sourceProductId": "4235"
+  },
+  "90": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "30",
+    "sourceProductId": "4235"
+  },
+  "91": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "32",
+    "sourceProductId": "4235"
+  },
+  "92": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "34",
+    "sourceProductId": "4235"
+  },
+  "93": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "36",
+    "sourceProductId": "4235"
+  },
+  "94": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "38",
+    "sourceProductId": "4235"
+  },
+  "95": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "40",
+    "sourceProductId": "4235"
+  },
+  "96": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "42",
+    "sourceProductId": "4235"
+  },
+  "98": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "Modello D",
+    "sourceProductId": "92"
+  },
+  "99": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "S/M",
+    "sourceProductId": "4304"
+  },
+  "100": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "L/XL",
+    "sourceProductId": "4304"
+  },
+  "101": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "Lunghezza 50cm",
+    "sourceProductId": "1626"
+  },
+  "102": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "Lunghezza 10mt",
+    "sourceProductId": "1626"
+  },
+  "105": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "ORO",
+    "sourceProductId": "4478"
+  },
+  "106": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "ARGENTO",
+    "sourceProductId": "4478"
+  },
+  "107": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "ADULTO",
+    "sourceProductId": "3321"
+  },
+  "108": {
+    "groupId": "8",
+    "group": "Taglia",
+    "value": "BAMBINO",
+    "sourceProductId": "3321"
+  },
+  "109": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "ROSSO/ARANCIO",
+    "sourceProductId": "2255"
+  },
+  "110": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "BLU/VERDE",
+    "sourceProductId": "2255"
+  },
+  "111": {
+    "groupId": "11",
+    "group": "SET MULTIPLO: \n                                                                  1 PEZZO",
+    "value": "5 PEZZI",
+    "sourceProductId": "1784"
+  },
+  "112": {
+    "groupId": "11",
+    "group": "SET MULTIPLO: \n                                                                  1 PEZZO",
+    "value": "10 PEZZI",
+    "sourceProductId": "1784"
+  },
+  "113": {
+    "groupId": "11",
+    "group": "SET MULTIPLO: \n                                                                  1 PEZZO",
+    "value": "1 PEZZO",
+    "sourceProductId": "1784"
+  },
+  "114": {
+    "groupId": "7",
+    "group": "Versione",
+    "value": "POSTERIORE",
+    "sourceProductId": "2882"
+  },
+  "117": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "Anniversario",
+    "sourceProductId": "3986"
+  },
+  "118": {
+    "groupId": "2",
+    "group": "Colore",
+    "value": "CLASSICO",
+    "sourceProductId": "2336"
+  }
+}
