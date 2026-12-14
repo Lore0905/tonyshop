@@ -1,0 +1,7388 @@
+[
+  {
+    "sku": "V2647",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865509699912",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 10
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Versione",
+          "position": 1,
+          "values": [
+            {
+              "name": "Modello A"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351685001544",
+          "sku": "V2647-240",
+          "price": "4.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Versione",
+              "name": "Modello A"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "240"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4107",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865556296008",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Arancione"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351786680648",
+          "sku": "V4107-1042",
+          "price": "24.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1042"
+            }
+          ]
+        },
+        {
+          "sku": "V4107-1043",
+          "price": "24.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1043"
+            }
+          ]
+        },
+        {
+          "sku": "V4107-1044",
+          "price": "24.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1044"
+            }
+          ]
+        },
+        {
+          "sku": "V4107-1045",
+          "price": "24.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1045"
+            }
+          ]
+        },
+        {
+          "sku": "V4107-1046",
+          "price": "24.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1046"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4205",
+    "status": "already-migrated",
+    "productId": "gid://shopify/Product/9865559638344"
+  },
+  {
+    "sku": "V4478",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4730",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4815",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "M066",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729801584968",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 4
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Arancione"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649974960456",
+          "sku": "M066-590",
+          "price": "344.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "590"
+            }
+          ]
+        },
+        {
+          "sku": "M066-592",
+          "price": "344.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "592"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M1249",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729805156680",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 172
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649984266568",
+          "sku": "M1249-99",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "99"
+            }
+          ]
+        },
+        {
+          "sku": "M1249-100",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "sku": "M1249-409",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "409"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M1250",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729805222216",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649984364872",
+          "sku": "M1250-213",
+          "price": "949.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 49,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "213"
+            }
+          ]
+        },
+        {
+          "sku": "M1250-214",
+          "price": "949.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 49,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "214"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M1613",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729805418824",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Arancione"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649984561480",
+          "sku": "M1613-117",
+          "price": "969.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 49,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "117"
+            }
+          ]
+        },
+        {
+          "sku": "M1613-116",
+          "price": "969.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 49,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "116"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2520",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729806434632",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 12
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Blu"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649986003272",
+          "sku": "V2520-200",
+          "price": "349.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "200"
+            }
+          ]
+        },
+        {
+          "sku": "V2520-530",
+          "price": "349.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "530"
+            }
+          ]
+        },
+        {
+          "sku": "V2520-531",
+          "price": "349.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "531"
+            }
+          ]
+        },
+        {
+          "sku": "V2520-748",
+          "price": "349.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "748"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3987",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "V4088",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729808171336",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649988591944",
+          "sku": "V4088-838",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "838"
+            }
+          ]
+        },
+        {
+          "sku": "V4088-839",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "839"
+            }
+          ]
+        },
+        {
+          "sku": "V4088-840",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "840"
+            }
+          ]
+        },
+        {
+          "sku": "V4088-841",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "841"
+            }
+          ]
+        },
+        {
+          "sku": "V4088-842",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 33,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "842"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E4340",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729808466248",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 11
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649988952392",
+          "sku": "E4340-1135",
+          "price": "1449.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1135"
+            }
+          ]
+        },
+        {
+          "sku": "E4340-1134",
+          "price": "1449.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1134"
+            }
+          ]
+        },
+        {
+          "sku": "E4340-1136",
+          "price": "1449.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1136"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4431",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "E4566",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V2336",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865499083080",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 30
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "CLASSICO"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351631229256",
+          "sku": "V2336-1130",
+          "price": "1049.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "CLASSICO"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1130"
+            }
+          ]
+        },
+        {
+          "sku": "V2336-1131",
+          "price": "1049.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1131"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3049",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865522512200",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 22
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "CLASSICO"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351698108744",
+          "sku": "V3049-1137",
+          "price": "999.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "CLASSICO"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1137"
+            }
+          ]
+        },
+        {
+          "sku": "V3049-1138",
+          "price": "999.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1138"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3986",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865552200008",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 35
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Anniversario"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351780028744",
+          "sku": "V3986-1128",
+          "price": "1199.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Anniversario"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1128"
+            }
+          ]
+        },
+        {
+          "sku": "V3986-1129",
+          "price": "1199.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "1129"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4100",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865556066632",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351786451272",
+          "sku": "V4100-845",
+          "price": "899.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "845"
+            }
+          ]
+        },
+        {
+          "sku": "V4100-846",
+          "price": "899.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "846"
+            }
+          ]
+        },
+        {
+          "sku": "V4100-847",
+          "price": "899.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "847"
+            }
+          ]
+        },
+        {
+          "sku": "V4100-848",
+          "price": "899.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "848"
+            }
+          ]
+        },
+        {
+          "sku": "V4100-849",
+          "price": "899.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "849"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4198",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865559441736",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 149
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Giallo"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351789957448",
+          "sku": "V4198-901",
+          "price": "1099.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "901"
+            }
+          ]
+        },
+        {
+          "sku": "V4198-898",
+          "price": "1099.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "898"
+            }
+          ]
+        },
+        {
+          "sku": "V4198-899",
+          "price": "1099.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Giallo"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "899"
+            }
+          ]
+        },
+        {
+          "sku": "V4198-900",
+          "price": "1099.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "900"
+            }
+          ]
+        },
+        {
+          "sku": "V4198-902",
+          "price": "1099.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "902"
+            }
+          ]
+        },
+        {
+          "sku": "V4198-903",
+          "price": "1099.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 65000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "903"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4394",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4453",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4575",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "M021",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729801519432",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649974894920",
+          "sku": "M021-81",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 50,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "81"
+            }
+          ]
+        },
+        {
+          "sku": "M021-82",
+          "price": "399.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 50,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "82"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M681",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729804468552",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649982431560",
+          "sku": "M681-174",
+          "price": "474.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "174"
+            }
+          ]
+        },
+        {
+          "sku": "M681-438",
+          "price": "474.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 60,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "438"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M1008",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729804960072",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Blu"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649984069960",
+          "sku": "M1008-402",
+          "price": "1249.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 150,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "402"
+            }
+          ]
+        },
+        {
+          "sku": "M1008-83",
+          "price": "1249.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 150,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "83"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M1916",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729805648200",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Nero"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649984823624",
+          "sku": "M1916-108",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 40,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "108"
+            }
+          ]
+        },
+        {
+          "sku": "M1916-109",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 40,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "109"
+            }
+          ]
+        },
+        {
+          "sku": "M1916-110",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 40,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "110"
+            }
+          ]
+        },
+        {
+          "sku": "M1916-410",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Nero"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 40,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "410"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "M1114",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729805746504",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649984921928",
+          "sku": "M1114-464",
+          "price": "649.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "464"
+            }
+          ]
+        },
+        {
+          "sku": "M1114-465",
+          "price": "649.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "465"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2521",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729806500168",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 363
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649986068808",
+          "sku": "V2521-202",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "202"
+            }
+          ]
+        },
+        {
+          "sku": "V2521-201",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "201"
+            }
+          ]
+        },
+        {
+          "sku": "V2521-203",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "203"
+            }
+          ]
+        },
+        {
+          "sku": "V2521-843",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "843"
+            }
+          ]
+        },
+        {
+          "sku": "V2521-844",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "844"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3733",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729807122760",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 109
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649986920776",
+          "sku": "V3733-675",
+          "price": "1199.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 115,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "675"
+            }
+          ]
+        },
+        {
+          "sku": "V3733-676",
+          "price": "1199.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 115,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "676"
+            }
+          ]
+        },
+        {
+          "sku": "V3733-812",
+          "price": "1199.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 115,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "812"
+            }
+          ]
+        },
+        {
+          "sku": "V3733-979",
+          "price": "1199.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 115,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "979"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3753",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865544859976",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 49
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Giallo fluo"
+            },
+            {
+              "name": "Arancione"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351769313608",
+          "sku": "V3753-652",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "652"
+            }
+          ]
+        },
+        {
+          "sku": "V3753-653",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "653"
+            }
+          ]
+        },
+        {
+          "sku": "V3753-654",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "654"
+            }
+          ]
+        },
+        {
+          "sku": "V3753-655",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "655"
+            }
+          ]
+        },
+        {
+          "sku": "V3753-656",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "656"
+            }
+          ]
+        },
+        {
+          "sku": "V3753-657",
+          "price": "499.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Giallo fluo"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 36000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "657"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3769",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729807319368",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Verde"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Rosso"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649987150152",
+          "sku": "V3769-672",
+          "price": "759.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 72,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "672"
+            }
+          ]
+        },
+        {
+          "sku": "V3769-673",
+          "price": "759.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 72,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "673"
+            }
+          ]
+        },
+        {
+          "sku": "V3769-674",
+          "price": "759.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 72,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "674"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4087",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729808105800",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Blu"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "ROSA"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649988526408",
+          "sku": "V4087-828",
+          "price": "849.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "828"
+            }
+          ]
+        },
+        {
+          "sku": "V4087-829",
+          "price": "849.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "829"
+            }
+          ]
+        },
+        {
+          "sku": "V4087-830",
+          "price": "849.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Blu"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "830"
+            }
+          ]
+        },
+        {
+          "sku": "V4087-831",
+          "price": "849.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "831"
+            }
+          ]
+        },
+        {
+          "sku": "V4087-832",
+          "price": "849.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "ROSA"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 80,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "832"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4339",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9729808400712",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 69
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Arancione"
+            },
+            {
+              "name": "Verde"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/51649988886856",
+          "sku": "V4339-960",
+          "price": "949.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Verde"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 95,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "960"
+            }
+          ]
+        },
+        {
+          "sku": "V4339-961",
+          "price": "949.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 95,
+                "unit": "KILOGRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "961"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V4605",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4606",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4607",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "E4766",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "E4789",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4827",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "L602",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865427550536",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 348
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "name": "RGB standard"
+            },
+            {
+              "name": "Caldo 3000-3200k"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351539609928",
+          "sku": "L602-73",
+          "price": "1.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Caldo 3000-3200k"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "73"
+            }
+          ]
+        },
+        {
+          "sku": "L602-74",
+          "price": "1.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Neutro 4000-4500k"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "74"
+            }
+          ]
+        },
+        {
+          "sku": "L602-75",
+          "price": "1.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Freddo 5500-6000k"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "75"
+            }
+          ]
+        },
+        {
+          "sku": "L602-76",
+          "price": "1.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "RGB standard"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "76"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "L309",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865413984584",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 45
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "name": "Caldo 3000-3200k"
+            }
+          ]
+        },
+        {
+          "name": "Input",
+          "position": 2,
+          "values": [
+            {
+              "name": "12V"
+            },
+            {
+              "name": "24V"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351523684680",
+          "sku": "L309-46",
+          "price": "59.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Caldo 3000-3200k"
+            },
+            {
+              "optionName": "Input",
+              "name": "12V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "46"
+            }
+          ]
+        },
+        {
+          "sku": "L309-47",
+          "price": "59.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "optionName": "Input",
+              "name": "12V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "47"
+            }
+          ]
+        },
+        {
+          "sku": "L309-48",
+          "price": "59.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "optionName": "Input",
+              "name": "12V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "48"
+            }
+          ]
+        },
+        {
+          "sku": "L309-49",
+          "price": "59.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Caldo 3000-3200k"
+            },
+            {
+              "optionName": "Input",
+              "name": "24V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "49"
+            }
+          ]
+        },
+        {
+          "sku": "L309-50",
+          "price": "59.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "optionName": "Input",
+              "name": "24V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "50"
+            }
+          ]
+        },
+        {
+          "sku": "L309-51",
+          "price": "59.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "optionName": "Input",
+              "name": "24V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "51"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "L329",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865414967624",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 57
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "name": "Caldo 3000-3200k"
+            }
+          ]
+        },
+        {
+          "name": "Input",
+          "position": 2,
+          "values": [
+            {
+              "name": "24V"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351524798792",
+          "sku": "L329-58",
+          "price": "44.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Caldo 3000-3200k"
+            },
+            {
+              "optionName": "Input",
+              "name": "24V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "58"
+            }
+          ]
+        },
+        {
+          "sku": "L329-59",
+          "price": "44.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "optionName": "Input",
+              "name": "24V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "59"
+            }
+          ]
+        },
+        {
+          "sku": "L329-60",
+          "price": "44.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "optionName": "Input",
+              "name": "24V"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "60"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "L556",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865425453384",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 41
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Neutro 4000-4500k"
+            },
+            {
+              "name": "Freddo 5500-6000k"
+            },
+            {
+              "name": "Caldo 3000-3200k"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351536791880",
+          "sku": "L556-61",
+          "price": "18.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Caldo 3000-3200k"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 500,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "61"
+            }
+          ]
+        },
+        {
+          "sku": "L556-62",
+          "price": "18.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Neutro 4000-4500k"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 500,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "62"
+            }
+          ]
+        },
+        {
+          "sku": "L556-63",
+          "price": "18.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Freddo 5500-6000k"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 500,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "63"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2990",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865520578888",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Taglia",
+          "position": 1,
+          "values": [
+            {
+              "name": "M"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351696175432",
+          "sku": "V2990-343",
+          "price": "3.00",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "M"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 100,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "343"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2786",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865514352968",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Rosso"
+            }
+          ]
+        },
+        {
+          "name": "Taglia",
+          "position": 2,
+          "values": [
+            {
+              "name": "S"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351689916744",
+          "sku": "V2786-274",
+          "price": "129.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            },
+            {
+              "optionName": "Taglia",
+              "name": "S"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "274"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2787",
+    "status": "skipped-or-error",
+    "reason": "Combinazione senza attributi"
+  },
+  {
+    "sku": "V2788",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865514418504",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Rosso"
+            }
+          ]
+        },
+        {
+          "name": "Taglia",
+          "position": 2,
+          "values": [
+            {
+              "name": "S"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351689982280",
+          "sku": "V2788-298",
+          "price": "139.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            },
+            {
+              "optionName": "Taglia",
+              "name": "S"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 500,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "298"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2861",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865516482888",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 16
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Taglia",
+          "position": 1,
+          "values": [
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351692046664",
+          "sku": "V2861-750",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "XS"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "750"
+            }
+          ]
+        },
+        {
+          "sku": "V2861-751",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "S"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "751"
+            }
+          ]
+        },
+        {
+          "sku": "V2861-752",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "M"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "752"
+            }
+          ]
+        },
+        {
+          "sku": "V2861-754",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "L"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "754"
+            }
+          ]
+        },
+        {
+          "sku": "V2861-755",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "XL"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "755"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V2862",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865516515656",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Taglia",
+          "position": 1,
+          "values": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XS"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351692079432",
+          "sku": "V2862-323",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "XS"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "323"
+            }
+          ]
+        },
+        {
+          "sku": "V2862-420",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "S"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "420"
+            }
+          ]
+        },
+        {
+          "sku": "V2862-421",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "M"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "421"
+            }
+          ]
+        },
+        {
+          "sku": "V2862-423",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "XL"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "423"
+            }
+          ]
+        },
+        {
+          "sku": "V2862-937",
+          "price": "99.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "L"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "937"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "V3728",
+    "status": "skipped-or-error",
+    "reason": "Combinazione senza attributi"
+  },
+  {
+    "sku": "V3950",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865551151432",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 107
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Giallo fluo"
+            },
+            {
+              "name": "Nero"
+            },
+            {
+              "name": "Bianco"
+            },
+            {
+              "name": "Arancione"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351778292040",
+          "sku": "V3950-701",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Arancione"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "701"
+            }
+          ]
+        },
+        {
+          "sku": "V3950-697",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Giallo fluo"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "697"
+            }
+          ]
+        },
+        {
+          "sku": "V3950-698",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Nero"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "698"
+            }
+          ]
+        },
+        {
+          "sku": "V3950-699",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Bianco"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "699"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E024",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865560523080",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Taglia",
+          "position": 1,
+          "values": [
+            {
+              "name": "30"
+            },
+            {
+              "name": "32"
+            },
+            {
+              "name": "34"
+            },
+            {
+              "name": "36"
+            },
+            {
+              "name": "38"
+            },
+            {
+              "name": "40"
+            },
+            {
+              "name": "42"
+            },
+            {
+              "name": "28"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351791038792",
+          "sku": "E024-912",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "28"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "912"
+            }
+          ]
+        },
+        {
+          "sku": "E024-913",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "30"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "913"
+            }
+          ]
+        },
+        {
+          "sku": "E024-914",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "32"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "914"
+            }
+          ]
+        },
+        {
+          "sku": "E024-915",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "34"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "915"
+            }
+          ]
+        },
+        {
+          "sku": "E024-916",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "36"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "916"
+            }
+          ]
+        },
+        {
+          "sku": "E024-917",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "38"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "917"
+            }
+          ]
+        },
+        {
+          "sku": "E024-918",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "40"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "918"
+            }
+          ]
+        },
+        {
+          "sku": "E024-919",
+          "price": "119.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "42"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 1000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "919"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "0459-100/0459-099",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865562718536",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 10
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Taglia",
+          "position": 1,
+          "values": [
+            {
+              "name": "L/XL"
+            },
+            {
+              "name": "S/M"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351793234248",
+          "sku": "0459-100/0459-099-947",
+          "price": "109.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "S/M"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "947"
+            }
+          ]
+        },
+        {
+          "sku": "0459-100/0459-099-948",
+          "price": "109.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Taglia",
+              "name": "L/XL"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "948"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "6060040251009",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "6060040291009",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "M1154",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865449505096",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 115
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Modello",
+          "position": 1,
+          "values": [
+            {
+              "name": "Modello KAYO"
+            },
+            {
+              "name": "Modello economico"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351566315848",
+          "sku": "M1154-800",
+          "price": "9.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Modello",
+              "name": "Modello economico"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "800"
+            }
+          ]
+        },
+        {
+          "sku": "M1154-799",
+          "price": "9.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Modello",
+              "name": "Modello KAYO"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "799"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E2283",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865497575752",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Versione",
+          "position": 1,
+          "values": [
+            {
+              "name": "Gomme off road"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351628149064",
+          "sku": "E2283-189",
+          "price": "16.39",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Versione",
+              "name": "Gomme off road"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 0,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "189"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E887",
+    "status": "skipped-or-error",
+    "reason": "Gruppi non uniformi"
+  },
+  {
+    "sku": "E888",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865438462280",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 0
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Nero lucido"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Grigio"
+            },
+            {
+              "name": "Bianco lucido"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351552913736",
+          "sku": "E888-146",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Bianco lucido"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "146"
+            }
+          ]
+        },
+        {
+          "sku": "E888-585",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Nero lucido"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "585"
+            }
+          ]
+        },
+        {
+          "sku": "E888-586",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "586"
+            }
+          ]
+        },
+        {
+          "sku": "E888-587",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Grigio"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "587"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E894",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865438724424",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 1
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Grigio"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351553175880",
+          "sku": "E894-147",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Grigio"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "147"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E898",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865438921032",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 4
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Bianco lucido"
+            },
+            {
+              "name": "Nero lucido"
+            },
+            {
+              "name": "Rosso"
+            },
+            {
+              "name": "Grigio"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351553372488",
+          "sku": "E898-581",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Bianco lucido"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "581"
+            }
+          ]
+        },
+        {
+          "sku": "E898-582",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Nero lucido"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "582"
+            }
+          ]
+        },
+        {
+          "sku": "E898-583",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Rosso"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "583"
+            }
+          ]
+        },
+        {
+          "sku": "E898-584",
+          "price": "29.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Grigio"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "584"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "sku": "E899",
+    "status": "dry-run",
+    "productId": "gid://shopify/Product/9865438986568",
+    "oldStock": [
+      {
+        "location": {
+          "id": "gid://shopify/Location/104951546184"
+        },
+        "quantities": [
+          {
+            "name": "available",
+            "quantity": 16
+          },
+          {
+            "name": "committed",
+            "quantity": 0
+          }
+        ]
+      }
+    ],
+    "input": {
+      "productOptions": [
+        {
+          "name": "Colore",
+          "position": 1,
+          "values": [
+            {
+              "name": "Bianco lucido"
+            },
+            {
+              "name": "Nero"
+            },
+            {
+              "name": "Grigio"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": "gid://shopify/ProductVariant/52351553438024",
+          "sku": "E899-179",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Grigio"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "cost": "27.99",
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "179"
+            }
+          ]
+        },
+        {
+          "sku": "E899-407",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Bianco lucido"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "cost": "27.99",
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "407"
+            }
+          ]
+        },
+        {
+          "sku": "E899-408",
+          "price": "39.99",
+          "compareAtPrice": null,
+          "taxable": true,
+          "optionValues": [
+            {
+              "optionName": "Colore",
+              "name": "Nero"
+            }
+          ],
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "requiresShipping": true,
+            "cost": "27.99",
+            "measurement": {
+              "weight": {
+                "value": 3000,
+                "unit": "GRAMS"
+              }
+            }
+          },
+          "inventoryQuantities": [
+            {
+              "locationId": "gid://shopify/Location/104951546184",
+              "name": "available",
+              "quantity": 0
+            }
+          ],
+          "metafields": [
+            {
+              "namespace": "autofantasy",
+              "key": "combination_id",
+              "type": "number_integer",
+              "value": "408"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]
