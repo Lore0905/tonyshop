@@ -1,12 +1,12 @@
 {
   "name": "tonyshop",
   "version": "1.0.0",
-  "description": "",
-  "main": "commons.js",
+  "description": "Shopify catalog tools, inventory services, and local AI applications.",
+  "main": "lib/shopify_client.js",
   "scripts": {
-    "sync": "node inventory-sync/index.js",
-    "sync:dry-run": "node inventory-sync/index.js --dry-run",
-    "test:inventory": "node --test inventory-sync/index.test.js"
+    "sync": "node services/inventory_sync/index.js",
+    "sync:dry-run": "node services/inventory_sync/index.js --dry-run",
+    "test:inventory": "node --test services/inventory_sync/index.test.js"
   },
   "repository": {
     "type": "git",

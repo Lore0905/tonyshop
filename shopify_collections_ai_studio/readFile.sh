@@ -1,2 +1,0 @@
-#!/bin/bash
-/usr/local/bin/node /Users/lorenzocastelli/projects/readFolder.js /Users/lorenzocastelli/projects/tonyshop/shopify_collections_ai_studio > /Users/lorenzocastelli/projects/tonyshop/shopify_collections_ai_studio/files.md

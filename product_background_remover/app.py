@@ -339,7 +339,7 @@ async def synchronize_products() -> int:
     """Synchronize through GraphQL.
 
     This shop returns an empty list from the legacy REST products endpoint despite
-    having products.  GraphQL is also the API already used by ../commons.js.
+    having products.  GraphQL is also the API already used by ../lib/shopify_client.js.
     Image IDs are converted back to their numeric REST IDs because uploads still
     use the REST image endpoint.
     """

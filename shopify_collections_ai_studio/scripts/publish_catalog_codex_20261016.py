@@ -3,8 +3,8 @@ import asyncio,json,time,sys
 from pathlib import Path
 import httpx
 BASE=Path(__file__).resolve().parents[1]
-REPORT=BASE/'data/codex-all-20261016-810b4820a46b.json'
-STATE=BASE/'data/codex_publish_all_2026-10-16.json'
+REPORT=BASE/'data/codex_all_20261016_810b4820a46b.json'
+STATE=BASE/'data/codex_publish_all_2026_10_16.json'
 URL='http://127.0.0.1:8770'
 
 def emit(message):print(json.dumps(message,ensure_ascii=False),flush=True)

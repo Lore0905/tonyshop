@@ -50,4 +50,4 @@ La sottoscheda **Import Autofantasy** mostra titolo, descrizione lunga/breve e m
 
 La descrizione usa un editor visuale e HTML ripulito. Le proposte passano controlli deterministici e una seconda revisione AI; quelle con problemi tecnici o fonte non verificabile non possono essere approvate. Il salvataggio azzera le approvazioni. La pubblicazione invia soltanto i quattro campi editoriali approvati, dopo controllo conflitti e backup persistente.
 
-Consulta [SEO_GUIDELINES.md](SEO_GUIDELINES.md) per fonti ufficiali, flusso completo, limiti e recupero dei backup.
+Consulta [seo_content_guidelines.md](seo_content_guidelines.md) per fonti ufficiali, flusso completo, limiti e recupero dei backup.

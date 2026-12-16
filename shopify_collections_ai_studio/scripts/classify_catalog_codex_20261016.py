@@ -1,13 +1,13 @@
 """Reviewed catalog migration: prepare proposals, never approve or publish.
-Run with --save only after reviewing data/codex_all_plan_2026-10-16.json.
+Run with --save only after reviewing data/codex_all_plan_2026_10_16.json.
 """
 import json,re,sys,unicodedata,collections,uuid,sqlite3
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import app
 from core import reuse_canonical_categories,compatibility_branch,path_key
-INPUT=app.DATA/'codex_all_input_2026-10-16.json'
-PLAN=app.DATA/'codex_all_plan_2026-10-16.json'
+INPUT=app.DATA/'codex_all_input_2026_10_16.json'
+PLAN=app.DATA/'codex_all_plan_2026_10_16.json'
 rows=json.loads(INPUT.read_text())
 def norm(s):
  s=unicodedata.normalize('NFKD',s.casefold());s=''.join(c for c in s if not unicodedata.combining(c));return re.sub(r'\s+',' ',re.sub(r'[^a-z0-9]+',' ',s)).strip()
