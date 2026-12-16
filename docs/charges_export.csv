@@ -1,0 +1,3 @@
+Bill #,Store Name,Shop ID,.myshopify.com URL,Charge category,Description,Amount,Currency,Start of billing cycle,End of billing cycle,Date,Order,Rate,App,Original amount,Original currency,Exchange rate,Usage quantity,Charge date
+624609469,tonishop,92703621448,https://tonishop.it,subscription_fee,Subscription Fee,27.0,EUR,2026-11-17,2026-12-17,2026-11-17,"","","",27.0,EUR,1.0,"",2026-11-17
+624609469,tonishop,92703621448,https://tonishop.it,shopify_email,2 emails sent (2 free),0.0,EUR,"","",2026-11-17,"","","",0.0,USD,0.90756198295,"",2026-11-01

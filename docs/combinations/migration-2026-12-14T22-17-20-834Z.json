@@ -2314,5 +2314,578 @@
         "sku": "V4311-939"
       }
     ]
+  },
+  {
+    "sku": "V4312",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865562980680",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351793496392",
+        "sku": "V4312-940"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677286728",
+        "sku": "V4312-941"
+      }
+    ]
+  },
+  {
+    "sku": "V4330",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865563504968",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351794020680",
+        "sku": "V4330-950"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677319496",
+        "sku": "V4330-951"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677352264",
+        "sku": "V4330-952"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677385032",
+        "sku": "V4330-953"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677417800",
+        "sku": "V4330-954"
+      }
+    ]
+  },
+  {
+    "sku": "R4790",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4791",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4792",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4793",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4795",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4797",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4803",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4805",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4806",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4807",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "R4824",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "M159",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865407332680",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351516967240",
+        "sku": "M159-244"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677450568",
+        "sku": "M159-245"
+      }
+    ]
+  },
+  {
+    "sku": "V2243",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865496461640",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351626346824",
+        "sku": "V2243-121"
+      }
+    ]
+  },
+  {
+    "sku": "M562",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865425748296",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351537152328",
+        "sku": "M562-1033"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677483336",
+        "sku": "M562-1034"
+      }
+    ]
+  },
+  {
+    "sku": "M690",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865431023944",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351544394056",
+        "sku": "M690-946"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677516104",
+        "sku": "M690-945"
+      }
+    ]
+  },
+  {
+    "sku": "m1626",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "M1627",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "M1628",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "V2482",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865503965512",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351676449096",
+        "sku": "V2482-618"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677548872",
+        "sku": "V2482-617"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677581640",
+        "sku": "V2482-619"
+      }
+    ]
+  },
+  {
+    "sku": "V2126",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865492758856",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351622414664",
+        "sku": "V2126-680"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677614408",
+        "sku": "V2126-681"
+      }
+    ]
+  },
+  {
+    "sku": "V2131",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865492889928",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351622545736",
+        "sku": "V2131-864"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677647176",
+        "sku": "V2131-865"
+      }
+    ]
+  },
+  {
+    "sku": "V2136",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865493021000",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351622676808",
+        "sku": "V2136-1049"
+      }
+    ]
+  },
+  {
+    "sku": "V2137",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865493053768",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351622709576",
+        "sku": "V2137-356"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677679944",
+        "sku": "V2137-357"
+      }
+    ]
+  },
+  {
+    "sku": "V4146",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4190",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865559179592",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351789695304",
+        "sku": "V4190-893"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677712712",
+        "sku": "V4190-894"
+      }
+    ]
+  },
+  {
+    "sku": "V4191",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865559212360",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351789728072",
+        "sku": "V4191-895"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677745480",
+        "sku": "V4191-896"
+      }
+    ]
+  },
+  {
+    "sku": "V4476",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "M271",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865412247880",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351521947976",
+        "sku": "M271-230"
+      }
+    ]
+  },
+  {
+    "sku": "M0143",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865406677320",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351516311880",
+        "sku": "M0143-943"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677778248",
+        "sku": "M0143-944"
+      }
+    ]
+  },
+  {
+    "sku": "E3608",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "M570",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865426010440",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351537480008",
+        "sku": "M570-430"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677811016",
+        "sku": "M570-431"
+      }
+    ]
+  },
+  {
+    "sku": "M1387",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865459401032",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351577293128",
+        "sku": "M1387-682"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677843784",
+        "sku": "M1387-683"
+      }
+    ]
+  },
+  {
+    "sku": "M1523",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865466282312",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351586861384",
+        "sku": "M1523-264"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677876552",
+        "sku": "M1523-518"
+      }
+    ]
+  },
+  {
+    "sku": "v2545",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865505898824",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351680184648",
+        "sku": "v2545-977"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677909320",
+        "sku": "v2545-978"
+      }
+    ]
+  },
+  {
+    "sku": "M1320",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865456451912",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351574278472",
+        "sku": "M1320-797"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403677942088",
+        "sku": "M1320-798"
+      }
+    ]
+  },
+  {
+    "sku": "E3448",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "E4103",
+    "status": "skipped-or-error",
+    "reason": "Differenze prezzo/peso sorgente: revisione manuale"
+  },
+  {
+    "sku": "V3420",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865534275912",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351713542472",
+        "sku": "V3420-785"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678302536",
+        "sku": "V3420-786"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678335304",
+        "sku": "V3420-787"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678368072",
+        "sku": "V3420-788"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678400840",
+        "sku": "V3420-789"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678433608",
+        "sku": "V3420-790"
+      }
+    ]
+  },
+  {
+    "sku": "V3730",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9729807057224",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/51649986855240",
+        "sku": "V3730-634"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678466376",
+        "sku": "V3730-636"
+      }
+    ]
+  },
+  {
+    "sku": "V4615",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4614",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4128",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865556984136",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351787401544",
+        "sku": "V4128-874"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678499144",
+        "sku": "V4128-875"
+      }
+    ]
+  },
+  {
+    "sku": "V4132",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865557115208",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351787532616",
+        "sku": "V4132-876"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678531912",
+        "sku": "V4132-877"
+      }
+    ]
+  },
+  {
+    "sku": "V3788",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865545875784",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351770362184",
+        "sku": "V3788-816"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678564680",
+        "sku": "V3788-813"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678597448",
+        "sku": "V3788-814"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678630216",
+        "sku": "V3788-815"
+      }
+    ]
+  },
+  {
+    "sku": "V4571",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "V4248",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865561014600",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351791530312",
+        "sku": "V4248-927"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678662984",
+        "sku": "V4248-926"
+      }
+    ]
+  },
+  {
+    "sku": "V4477",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "m1636",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865470771528",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351594201416",
+        "sku": "m1636-819"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678695752",
+        "sku": "m1636-820"
+      }
+    ]
+  },
+  {
+    "sku": "V3321",
+    "status": "updated",
+    "productId": "gid://shopify/Product/9865531261256",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/52351710429512",
+        "sku": "V3321-1007"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/55403678728520",
+        "sku": "V3321-1008"
+      }
+    ]
+  },
+  {
+    "sku": "V4732",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
+  },
+  {
+    "sku": "E4623",
+    "status": "skipped-or-error",
+    "reason": "SKU non trovato o ambiguo"
   }
 ]

@@ -1,7 +1,10 @@
 const axios = require('axios');
 const crypto = require('node:crypto');
 const path = require('node:path');
-require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
+const fs = require('node:fs');
+let envDir = __dirname;
+while (!fs.existsSync(path.join(envDir, '.env')) && path.dirname(envDir) !== envDir) envDir = path.dirname(envDir);
+if (fs.existsSync(path.join(envDir, '.env'))) require('dotenv').config({ path: path.join(envDir, '.env') });
 
 const API_VERSION = '2026-07';
 const PAGE_SIZE = 100;
@@ -68,26 +71,33 @@ async function prestaList(resource, fields) {
 }
 
 function sourceMap(products, combinations, stocks) {
-  const refs = new Map();
-  const productsWithCombinations = new Set(combinations.map((combination) => String(combination.id_product)));
-  for (const product of products) refs.set(`p:${product.id}`, String(product.reference ?? '').trim());
-  for (const combination of combinations) refs.set(`c:${combination.id}`, String(combination.reference ?? '').trim());
+  const refs = new Map(products.map(p => [String(p.id), String(p.reference ?? '').trim()]));
+  const combos = new Map(combinations.map(c => [String(c.id), c]));
+  const parents = new Set(combinations.map(c => String(c.id_product)));
   const result = new Map();
   const ambiguous = new Set();
-  for (const stock of stocks) {
-    const attributeId = Number(stock.id_product_attribute);
-    if (!attributeId && productsWithCombinations.has(String(stock.id_product))) continue;
-    const sku = refs.get(attributeId ? `c:${attributeId}` : `p:${stock.id_product}`);
-    if (!sku) continue;
-    if (ambiguous.has(sku)) continue;
-    if (result.has(sku)) {
-      result.delete(sku);
-      ambiguous.add(sku);
-      continue;
-    }
-    result.set(sku, quantity(stock.quantity, `SKU ${sku}`));
+  function add(key, row) {
+    if (!key || ambiguous.has(key)) return;
+    if (result.has(key)) { result.delete(key); ambiguous.add(key); return; }
+    result.set(key, row);
   }
-  if (!result.size) throw new Error('Nessuna giacenza con SKU restituita da PrestaShop');
+  for (const stock of stocks) {
+    const pid = String(stock.id_product);
+    const cid = String(stock.id_product_attribute);
+    if (String(stock.id_shop) !== PRESTA_SHOP_ID) continue;
+    if (!/^\d+$/.test(cid)) throw new Error('ID combinazione non valido');
+    const parent = refs.get(pid);
+    if (cid === '0') {
+      if (parents.has(pid) || !parent) continue;
+      add(`sku:${parent}`, { sku: parent, desired: quantity(stock.quantity, parent), kind: 'simple' });
+    } else {
+      const c = combos.get(cid);
+      if (!c || String(c.id_product) !== pid) continue;
+      const sku = parent ? `${parent}-${cid}` : '';
+      add(`combination:${cid}`, { sku, reference: String(c.reference ?? '').trim(), desired: quantity(stock.quantity, cid), kind: 'variant', cid, pid });
+    }
+  }
+  if (!result.size) throw new Error('Nessuna giacenza valida da PrestaShop');
   result.ambiguous = ambiguous;
   return result;
 }
@@ -114,7 +124,10 @@ async function shopifyClient() {
 async function shopifyMap(graphql, selectedLocation) {
   const query = `query Variants($after: String, $location: ID!) {
     productVariants(first: 100, after: $after) {
-      nodes { sku inventoryItem { id tracked inventoryLevel(locationId: $location) { quantities(names: ["available"]) { quantity } } } }
+      nodes { sku id
+        combination: metafield(namespace: "autofantasy", key: "combination_id") { value }
+        product { source: metafield(namespace: "autofantasy", key: "product_id") { value } }
+        inventoryItem { id tracked inventoryLevel(locationId: $location) { quantities(names: ["available"]) { quantity } } } }
       pageInfo { hasNextPage endCursor }
     }
   }`;
@@ -129,41 +142,57 @@ async function shopifyMap(graphql, selectedLocation) {
     if (!page?.nodes || !page.pageInfo) throw new Error('Pagina varianti Shopify non valida');
     for (const variant of page.nodes) {
       const sku = String(variant.sku ?? '').trim();
-      if (!sku) continue;
-      if (ambiguous.has(sku)) continue;
-      if (result.has(sku)) {
-        result.delete(sku);
-        ambiguous.add(sku);
-        continue;
-      }
       const item = variant.inventoryItem;
-      result.set(sku, {
+      const cid = variant.combination?.value?.trim() || '';
+      const row = { variantId: variant.id, sku, cid, pid: variant.product?.source?.value?.trim() || '',
         id: item?.id, tracked: item?.tracked,
-        available: item?.inventoryLevel?.quantities?.find((q) => q.quantity != null)?.quantity ?? null,
-      });
+        available: item?.inventoryLevel?.quantities?.find(q => q.quantity != null)?.quantity ?? null };
+      for (const key of [sku && `sku:${sku}`, cid && `combination:${cid}`].filter(Boolean)) {
+        if (ambiguous.has(key)) continue;
+        if (result.has(key)) { result.delete(key); ambiguous.add(key); continue; }
+        result.set(key, row);
+      }
     }
     if (page.pageInfo.hasNextPage && (!page.pageInfo.endCursor || page.pageInfo.endCursor === after)) throw new Error('Paginazione Shopify bloccata');
     after = page.pageInfo.hasNextPage ? page.pageInfo.endCursor : null;
   } while (after);
   result.ambiguous = ambiguous;
-  console.log(`Shopify: ${result.size} SKU su ${pages} pagine`);
+  console.log(`Shopify: ${result.size} chiavi di ricerca su ${pages} pagine`);
   return result;
 }
 
 function plan(source, destination) {
   const updates = [];
-  const stats = { source: source.size, shopify: destination.size, matched: 0, unchanged: 0, missing: 0, skipped: 0, zero: 0,
-    ambiguousSource: source.ambiguous?.size ?? 0, ambiguousShopify: destination.ambiguous?.size ?? 0 };
-  for (const [sku, desired] of source) {
-    const item = destination.get(sku);
-    if (!item) { if (!destination.ambiguous?.has(sku)) stats.missing++; continue; }
-    stats.matched++;
-    if (!item.tracked || item.available === null || !item.id) { stats.skipped++; continue; }
-    if (desired === item.available) { stats.unchanged++; continue; }
-    if (desired === 0) stats.zero++;
-    updates.push({ sku, inventoryItemId: item.id, quantity: desired, changeFromQuantity: item.available });
+  const stats = { source: source.size, shopify: new Set([...destination.values()].map(v => v.variantId)).size, matched: 0, unchanged: 0, missing: 0, skipped: 0, zero: 0,
+    matchedVariants: 0, matchedSimple: 0, ambiguousSource: source.ambiguous?.size ?? 0, ambiguousShopify: destination.ambiguous?.size ?? 0 };
+  const claims = new Map();
+  for (const [key, row] of source) {
+    const keys = [key];
+    if (row.kind === 'variant' && row.sku) keys.push(`sku:${row.sku}`);
+    if (keys.some(k => destination.ambiguous?.has(k))) { stats.skipped++; continue; }
+    const candidates = keys.map(k => destination.get(k)).filter(Boolean);
+    if (!candidates.length) { stats.missing++; continue; }
+    const item = candidates[0];
+    if (candidates.some(v => v.variantId !== item.variantId) ||
+        (row.kind === 'simple' && item.cid) ||
+        (row.kind === 'variant' && ((item.cid && item.cid !== row.cid) || (item.pid && item.pid !== row.pid)))) {
+      stats.skipped++; continue;
+    }
+    if (!item.id) { stats.skipped++; continue; }
+    const list = claims.get(item.id) || [];
+    list.push({ item, row }); claims.set(item.id, list);
   }
-  if (!stats.matched) throw new Error('Nessuno SKU della fonte corrisponde a Shopify');
+  for (const list of claims.values()) {
+    if (list.length !== 1) { stats.skipped += list.length; continue; }
+    const { item, row } = list[0];
+    stats.matched++;
+    stats[row.kind === 'variant' ? 'matchedVariants' : 'matchedSimple']++;
+    if (!item.tracked || item.available === null) { stats.skipped++; continue; }
+    if (row.desired === item.available) { stats.unchanged++; continue; }
+    if (row.desired === 0) stats.zero++;
+    updates.push({ sku: item.sku || row.sku || `combination:${row.cid}`, inventoryItemId: item.id, quantity: row.desired, changeFromQuantity: item.available });
+  }
+  if (!stats.matched) throw new Error('Nessuna corrispondenza tra fonte e Shopify');
   return { updates, stats };
 }
 
@@ -239,7 +268,7 @@ async function main() {
       console.log(`Verifica finale superata: ${updated} aggiornamenti confermati`);
     }
     console.log(dryRun ? `Dry run completato: ${updates.length} aggiornamenti previsti, nessuna scrittura` : `Sync completata: ${updated} SKU aggiornati`);
-    await notify(`✅ Sync inventario ${dryRun ? 'simulata' : 'completata'}\nSKU fonte: ${stats.source}\nCorrispondenti: ${stats.matched}\nAggiornati: ${updated}\nDa aggiornare: ${updates.length}\nAzzerati: ${stats.zero}\nSenza corrispondenza: ${stats.missing}\nSaltati: ${stats.skipped}\nSKU ambigui fonte: ${stats.ambiguousSource}\nSKU ambigui Shopify: ${stats.ambiguousShopify}`);
+    await notify(`✅ Sync inventario ${dryRun ? 'simulata' : 'completata'}\nRighe fonte: ${stats.source}\nVarianti abbinate: ${stats.matchedVariants}\nProdotti semplici abbinati: ${stats.matchedSimple}\nCorrispondenti: ${stats.matched}\nAggiornati: ${updated}\nDa aggiornare: ${updates.length}\nAzzerati: ${stats.zero}\nSenza corrispondenza: ${stats.missing}\nSaltati: ${stats.skipped}\nSKU ambigui fonte: ${stats.ambiguousSource}\nSKU ambigui Shopify: ${stats.ambiguousShopify}`);
   } catch (error) {
     console.error(error.message);
     try { await notify(`❌ Sync inventario fallita\n${error.message}`); }
